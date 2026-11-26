@@ -586,6 +586,8 @@ sayRight(heavy, 'WEDNESDAY 25 NOVEMBER 2026', SIZE - M, 966, 10, MUTED, 1.6);
 
 
 // ------------------------------------------------------------------ layout audit
+// Every string the poster prints is measured here against the room it has. A too-long line stops
+// the build instead of being drawn past a border: the committed image never ships a clipped word.
 
 const limits: { what: string; width: number; room: number }[] = [];
 limits.push({ what: 'masthead', width: heavy.measure('THE WORLD IN SIX STORIES', 12, 1.8), room: motifX - M - 24 });
